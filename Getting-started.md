@@ -1,14 +1,14 @@
-There are three ways to get started with using flattish:
+###There are three ways to get started with using flattish:
 
-##### [Download](#download) and use the latest release build
+#### Option 1: [Download](#download) and use the latest release build
 
 Use the flattish.css base right away with the included CSS and default images.
 
-###### Customize your own version of flattish with the [theme editor](#customize)
+#### Option 2: Customize your own version of flattish with the [theme editor](#customize)
 
-[Use the flattish customizer to tailor flattish to your sub!](http://emyarod.github.io/flattish/) The theme editor has built in addon support for quick and easy customization.
+[Use the flattish customizer to tailor the base stylesheet to your sub!](http://emyarod.github.io/flattish/) The theme editor has built in addon support for quick and easy customization.
 
-###### Use the latest, untested, and unreleased [development build](#help-develop-flattish)
+#### Option 3: Use the latest, untested, and unreleased [development build](#help-develop-flattish)
 
 If you wish to develop the latest, cutting edge (and not completely tested) version of flattish:
 
