@@ -1,6 +1,6 @@
 **Flattish** is a Reddit CSS theme written according to Google's [Material Design](https://www.google.com/design/spec/material-design/introduction.html) specifications.
 
-![Flattish](http://i.imgur.com/eenJfpS.png)
+![Flattish](http://i.imgur.com/m0eTQm5.png)
 
 ## Features
 
@@ -21,7 +21,7 @@ Tabs and buttons will trigger animations and effects on hovering or clicking.
 
 Flattish also features a dark theme for RES nightmode users!
 
-![nightmode](http://i.imgur.com/UUjdtOX.png)
+![nightmode](http://i.imgur.com/JCMF8ZG.png)
 
 **Make sure you add the following line to the sidebar of your subreddit:**
 
