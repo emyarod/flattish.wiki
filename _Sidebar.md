@@ -15,4 +15,5 @@
 * Pinned topics
 
 ### Help
-* Make a post on /r/flattish or /r/csshelp
+* /r/csshelp
+* /r/flattish
