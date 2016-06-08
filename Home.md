@@ -71,7 +71,7 @@ There are three options to get started with using flattish:
 
 #### Customize
 
-[Use the flattish customizer to tailor flattish to your sub!](http://emyarod.github.io/flattish/)
+[Use the flattish customizer to tailor the base stylesheet to your sub!](http://emyarod.github.io/flattish/)
 
 #### Help develop flattish
 
