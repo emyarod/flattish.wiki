@@ -26,12 +26,12 @@ input[name=uh][value$="d"] ~ a::after {
 
 and so on.
 
-Regardless of how many images you choose to rotate between:
+Regardless of how many images you choose to rotate between, append the appropriate code block to your stylesheet:
 
-* [Rotating header addon (by itself)](#rotating-header-addon-by-itself)
+* [Rotating header addon](#rotating-header-addon-by-itself)
 * [Rotating header (with large header addon)](#rotating-header-with-large-header-addon)
 
-#### Rotating header addon (by itself)
+#### Rotating header addon
 
 ```
 input[name=uh] ~ a::after {
