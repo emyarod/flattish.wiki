@@ -12,7 +12,7 @@
 * [Large header](https://github.com/emyarod/flattish/wiki/Large-header-addon)
 * [Rotating header](https://github.com/emyarod/flattish/wiki/Rotating-header-addon)
 * [Sidebar image](https://github.com/emyarod/flattish/wiki/Sidebar-image-addon)
-* Pinned topics
+* [Pinned topics](https://github.com/emyarod/flattish/wiki/Pinned-topics-addon)
 
 ### Help
 * /r/csshelp
