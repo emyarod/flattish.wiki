@@ -4,10 +4,10 @@ If you are already using flattish and wish to use this addon after the initial i
 
 **Be sure to replace $sidebar-img-height with the actual height of your sidebar image**
 
-* [Sidebar image]()
-* [Sidebar image (with large header)]()
+* [Sidebar image](#sidebar-image-without-large-header)
+* [Sidebar image (with large header)](#sidebar-image-with-large-header)
 
-### Sidebar image without large header
+#### Sidebar image without large header
 
 ```
 .titlebox::before {
