@@ -5,7 +5,7 @@ If you are already using flattish and wish to use this addon after the initial i
 * Large header addon (by itself)
 * Large header (with pinned topics)
 * Large header (with rotating header)
-* [Large header (with sidebar image)](#sidebar)
+* [Large header (with sidebar image)](#large-header-with-sidebar-image)
 
 #### Large header addon (by itself)
 
