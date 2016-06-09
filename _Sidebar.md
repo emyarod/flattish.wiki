@@ -15,5 +15,5 @@
 * [Pinned topics](https://github.com/emyarod/flattish/wiki/Pinned-topics-addon)
 
 ### Help
-* /r/csshelp
-* /r/flattish
+* [/r/csshelp](https://www.reddit.com/r/csshelp)
+* [/r/flattish](https://www.reddit.com/r/flattish)
