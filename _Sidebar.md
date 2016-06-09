@@ -10,8 +10,8 @@
 
 ### Configuring addons
 * [Large header](https://github.com/emyarod/flattish/wiki/Large-header-addon)
-* Rotating header
-* [Sidebar image](https://github.com/emyarod/flattish/wiki/Sidebar-image-addon)
+* [Rotating header](https://github.com/emyarod/flattish/wiki/Rotating-header-addon)
+* [Sidebar image](/Sidebar-image-addon)
 * Pinned topics
 
 ### Help
