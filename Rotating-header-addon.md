@@ -62,4 +62,8 @@ input[name=uh] ~ a::after {
   pointer-events: none;
   background-attachment: scroll, fixed;
 }
+
+body::before { background-image: $scrim,url(%%header1%%); }
+
+body.loggedin::before { display: none; }
 ```
