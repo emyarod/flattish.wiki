@@ -6,7 +6,7 @@
 
 #### Option 2: [Download](#download) and use the latest release build
 
-Use the flattish.css base right away with the included CSS and default images.
+Use the vanilla flattish.css base right away with the included CSS and default images.
 
 #### Option 3: Use the latest, untested, and unreleased [development build](#help-develop-flattish)
 
