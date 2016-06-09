@@ -9,9 +9,9 @@
 * FAQ
 
 ### Configuring addons
-* Large header
+* [Large header](https://github.com/emyarod/flattish/wiki/Large-header-addon)
 * Rotating header
-* Sidebar image
+* [Sidebar image](https://github.com/emyarod/flattish/wiki/Sidebar-image-addon)
 * Pinned topics
 
 ### Help
