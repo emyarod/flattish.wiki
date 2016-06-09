@@ -2,6 +2,11 @@ If you are starting from scratch and want your subreddit to make use of the larg
 
 If you are already using flattish and wish to use this addon after the initial install, you will need to append the following lines of code to your stylesheet (depending on which addons you also plan to install):
 
+* Large header addon (by itself)
+* Large header (with pinned topics)
+* Large header (with rotating header)
+* [Large header (with sidebar image)](#sidebar)
+
 #### Large header addon (by itself)
 
 ```
