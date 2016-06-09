@@ -28,6 +28,9 @@ and so on.
 
 Regardless of how many images you choose to rotate between:
 
+* [Rotating header addon (by itself)](#rotating-header-addon-by-itself)
+* [Rotating header (with large header addon)](#rotating-header-with-large-header-addon)
+
 #### Rotating header addon (by itself)
 
 ```
