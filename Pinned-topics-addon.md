@@ -1,13 +1,45 @@
 If you are starting from scratch and want your subreddit to make use of the pinned topics addon, the [theme editor](http://emyarod.github.io/flattish/) has the option built in.
 
-If you are already using flattish and wish to use this addon after the initial install, you will need to append the following lines of code to your stylesheet (depending on which addons you also plan to install):
+If you are already using flattish and wish to use this addon after the initial install, you will need to append the following lines of code to your stylesheet (depending on which addons you also plan to install). For example, a topic list containing 3 links and 2 dropdown menus will look like:
 
-Pinned topics can either be links (or just text) in `<p>` elements or dropdown menus in `<li>` elements.
+```
+.res-nightmode .titlebox blockquote p:nth-of-type(1) { background-position: -60px -120px; }
+
+.titlebox blockquote p:nth-of-type(2) { background-position: 0 0; }
+
+.res-nightmode .titlebox blockquote p:nth-of-type(2) { background-position: -60px 0; }
+
+.titlebox blockquote p:nth-of-type(3) { background-position: -60px -60px; }
+
+.res-nightmode .titlebox blockquote p:nth-of-type(3) { background-position: -120px -60px; }
+
+.titlebox blockquote ul:nth-of-type(1) { background-position: -180px -60px; }
+
+.res-nightmode .titlebox blockquote ul:nth-of-type(1) { background-position: -180px -120px; }
+
+.titlebox blockquote ul:nth-of-type(2) { background-position: 0 -180px; }
+
+.res-nightmode .titlebox blockquote ul:nth-of-type(2) { background-position: -60px -180px; }
+```
+
+The order of your pinned topics will be determined by your sidebar markdown. To pick the background image for each pinned item, refer to the background positions for each icon:
+
+Icon | Default position | Night mode position
+---|---|---
+Album | -15px -15px | -75px -15px
+Notice | -135px -15px | -15px -75px
+Calendar | -75px -75px | -135px -75px
+Help | -15px -135px | -75px -135px
+Info | -135px -135px | -195px -15px
+Media | -195px -75px | -195px -135px
+Shows | -15px -195px | -75px -195px
+
+Pinned topics can either be links (or just text) in `<p>` elements or dropdown menus in `<li>` elements. Depending on how many topics you choose to pin, you will have to style the `nth-of-type` paragraph or list item elements.
 
 Regardless of how many topics you which to pin, append the appropriate block of code to your stylesheet:
 
-* Pinned topics
-* Pinned topics (with large header addon)
+* [Pinned topics](#pinned-topics)
+* [Pinned topics (with large header addon)](#pinned-topics-with-large-header-addon)
 
 #### Pinned topics
 
