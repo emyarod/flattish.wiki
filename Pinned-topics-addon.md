@@ -3,23 +3,41 @@ If you are starting from scratch and want your subreddit to make use of the pinn
 If you are already using flattish and wish to use this addon after the initial install, you will need to append the following lines of code to your stylesheet (depending on which addons you also plan to install). For example, a topic list containing 3 links and 2 dropdown menus will look like:
 
 ```
-.res-nightmode .titlebox blockquote p:nth-of-type(1) { background-position: -60px -120px; }
+.res-nightmode .titlebox blockquote p:nth-of-type(1) {
+  background-position: -60px -120px;
+}
 
-.titlebox blockquote p:nth-of-type(2) { background-position: 0 0; }
+.titlebox blockquote p:nth-of-type(2) {
+  background-position: 0 0;
+}
 
-.res-nightmode .titlebox blockquote p:nth-of-type(2) { background-position: -60px 0; }
+.res-nightmode .titlebox blockquote p:nth-of-type(2) {
+  background-position: -60px 0;
+}
 
-.titlebox blockquote p:nth-of-type(3) { background-position: -60px -60px; }
+.titlebox blockquote p:nth-of-type(3) {
+  background-position: -60px -60px;
+}
 
-.res-nightmode .titlebox blockquote p:nth-of-type(3) { background-position: -120px -60px; }
+.res-nightmode .titlebox blockquote p:nth-of-type(3) {
+  background-position: -120px -60px;
+}
 
-.titlebox blockquote ul:nth-of-type(1) { background-position: -180px -60px; }
+.titlebox blockquote ul:nth-of-type(1) {
+  background-position: -180px -60px;
+}
 
-.res-nightmode .titlebox blockquote ul:nth-of-type(1) { background-position: -180px -120px; }
+.res-nightmode .titlebox blockquote ul:nth-of-type(1) {
+  background-position: -180px -120px;
+}
 
-.titlebox blockquote ul:nth-of-type(2) { background-position: 0 -180px; }
+.titlebox blockquote ul:nth-of-type(2) {
+  background-position: 0 -180px;
+}
 
-.res-nightmode .titlebox blockquote ul:nth-of-type(2) { background-position: -60px -180px; }
+.res-nightmode .titlebox blockquote ul:nth-of-type(2) {
+  background-position: -60px -180px;
+}
 ```
 
 The order of your pinned topics will be determined by your sidebar markdown. To pick the background image for each pinned item, refer to the background positions for each icon:
