@@ -2,6 +2,8 @@ If you are starting from scratch and want your subreddit to make use of the pinn
 
 If you are already using flattish and wish to use this addon after the initial install, you will need to append the following lines of code to your stylesheet (depending on which addons you also plan to install):
 
+Regardless of how many topics you which to pin, append the appropriate block of code to your stylesheet:
+
 * Pinned topics
 * Pinned topics (with large header addon)
 
